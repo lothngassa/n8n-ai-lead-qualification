@@ -1,0 +1,10 @@
+{
+  "channel": "form",
+  "form": {
+    "name": "Crypto Profits",
+    "email": "promo@fastcash-crypto.biz",
+    "page": "contact",
+    "message": "Earn $5,000 a week with our bitcoin trading bot! Click here: http://fastcash-crypto.example http://short.example/x1 http://short.example/x2 http://short.example/x3"
+  },
+  "test_mode": true
+}

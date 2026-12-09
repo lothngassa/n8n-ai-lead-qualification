@@ -1,0 +1,14 @@
+{
+  "channel": "form",
+  "form": {
+    "name": "Aoife Brennan",
+    "email": "aoife.brennan@greenbin.ie",
+    "company": "GreenBin Services",
+    "job_title": "Procurement Manager",
+    "country": "Ireland",
+    "fleet_size": "60 refuse trucks",
+    "page": "contact",
+    "message": "We've shortlisted three fleet management vendors, Fleetwise is one of them. Can we schedule a call this week to go through pricing and the implementation timeline?"
+  },
+  "test_mode": true
+}
